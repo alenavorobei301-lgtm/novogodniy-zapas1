@@ -20,9 +20,3 @@ player.addEventListener("close", () => {
   video.load();
 });
 
-// The offer ends at midnight after December 2 in Moscow.
-const endOfOffer = Date.parse("2026-12-03T00:00:00+03:00");
-if (Date.now() >= endOfOffer) {
-  document.querySelector("#price").hidden = true;
-  document.querySelector("#price-expired").hidden = false;
-}
